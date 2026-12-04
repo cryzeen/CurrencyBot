@@ -12,6 +12,7 @@
 ## ⚙️ Встановлення та запуск
 
 1. **Клонувати репозиторій:**
-   ```bash
-   git clone [https://github.com/your-username/currency_bot.git](https://github.com/your-username/currency_bot.git)
-   cd currency_bot
+
+```bash
+git clone https://github.com/cryzeen/CurrencyBot.git
+cd CurrencyBot
